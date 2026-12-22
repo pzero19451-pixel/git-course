@@ -1,1 +1,2 @@
-Input user information
+Input User Name
+Check User Name
